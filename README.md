@@ -13,7 +13,7 @@
 - [Программа](Syllabus/README.md)
 - [Задания](/Assignments/Assignments_bank.md)
 - [Хендауты](Handouts)
-- [Вопросы к зачету](/Handouts/Week_10.md)
+- [Вопросы к зачету](/Exam/Exam_questions.md)
 
 ## Описание курса 
 
